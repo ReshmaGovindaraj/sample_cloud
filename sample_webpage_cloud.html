@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TravelX - Explore the World</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Montserrat',sans-serif;
+    }
+
+    body{
+      background:#f4f7fb;
+      overflow-x:hidden;
+    }
+
+    /* Navbar */
+    nav{
+      width:100%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:20px 8%;
+      position:absolute;
+      top:0;
+      z-index:1000;
+    }
+
+    .logo{
+      color:white;
+      font-size:30px;
+      font-weight:700;
+    }
+
+    nav ul{
+      list-style:none;
+      display:flex;
+      gap:30px;
+    }
+
+    nav ul li a{
+      color:white;
+      text-decoration:none;
+      font-weight:500;
+      transition:0.3s;
+    }
+
+    nav ul li a:hover{
+      color:#ffd166;
+    }
+
+    .nav-btn{
+      padding:10px 22px;
+      border:none;
+      border-radius:30px;
+      background:#ffd166;
+      font-weight:600;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .nav-btn:hover{
+      transform:scale(1.05);
+    }
+
+    /* Hero Section */
+    .hero{
+      width:100%;
+      height:100vh;
+      background:
+      linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),
+      url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop');
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:white;
+      padding:20px;
+    }
+
+    .hero-content h1{
+      font-size:70px;
+      margin-bottom:20px;
+    }
+
+    .hero-content p{
+      font-size:20px;
+      max-width:700px;
+      margin:auto;
+      line-height:1.8;
+      margin-bottom:35px;
+    }
+
+    .hero-btn{
+      padding:15px 35px;
+      border:none;
+      border-radius:40px;
+      background:#ffd166;
+      font-size:17px;
+      font-weight:600;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .hero-btn:hover{
+      background:white;
+      transform:translateY(-5px);
+    }
+
+    /* Destinations */
+    .destinations{
+      padding:80px 8%;
+      text-align:center;
+    }
+
+    .destinations h2{
+      font-size:42px;
+      margin-bottom:50px;
+      color:#1e293b;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:30px;
+    }
+
+    .card{
+      background:white;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 10px 25px rgba(0,0,0,0.1);
+      transition:0.4s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:25px;
+    }
+
+    .card-content h3{
+      margin-bottom:10px;
+      color:#0f172a;
+    }
+
+    .card-content p{
+      color:#64748b;
+      font-size:15px;
+      line-height:1.6;
+    }
+
+    /* Footer */
+    footer{
+      background:#0f172a;
+      color:white;
+      text-align:center;
+      padding:25px;
+      margin-top:50px;
+    }
+
+    @media(max-width:900px){
+
+      .hero-content h1{
+        font-size:45px;
+      }
+
+      nav ul{
+        display:none;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav>
+
+    <div class="logo">TravelX</div>
+
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Packages</a></li>
+      <li><a href="#">Destinations</a></li>
+      <li><a href="#">Gallery</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+
+    <button class="nav-btn">Book Now</button>
+
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <h1>Explore The World</h1>
+
+      <p>
+        Discover breathtaking destinations, luxury vacations,
+        and unforgettable adventures with TravelX.
+      </p>
+
+      <button class="hero-btn">Start Your Journey</button>
+
+    </div>
+
+  </section>
+
+  <!-- Destinations -->
+  <section class="destinations">
+
+    <h2>Popular Destinations</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop" alt="Maldives">
+
+        <div class="card-content">
+          <h3>Maldives</h3>
+          <p>
+            Crystal clear water, luxury resorts, and beautiful sunsets.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1493558103817-58b2924bce98?q=80&w=1200&auto=format&fit=crop" alt="Paris">
+
+        <div class="card-content">
+          <h3>Paris</h3>
+          <p>
+            Experience romance, fashion, and iconic landmarks in France.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop" alt="Bali">
+
+        <div class="card-content">
+          <h3>Bali</h3>
+          <p>
+            Relax in tropical paradise with beaches and cultural beauty.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2026 TravelX | Designed with HTML & CSS
+  </footer>
+
+</body>
+</html>
